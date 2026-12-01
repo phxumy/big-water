@@ -1,0 +1,47 @@
+{
+  "models": [
+    "models\\2D\\axis_drink_base.mph",
+    "models\\2D\\axis_drink_coarse.mph",
+    "models\\2D\\axis_drink_fine.mph",
+    "models\\2D\\axis_drink_handoff.mph",
+    "models\\2D\\axis_drink_time.mph",
+    "models\\2D\\axis_refill_base.mph",
+    "models\\2D\\axis_refill_coarse.mph",
+    "models\\2D\\axis_refill_coarse_full.mph",
+    "models\\2D\\axis_refill_cons2.mph",
+    "models\\2D\\axis_refill_cons3.mph",
+    "models\\2D\\axis_refill_fine.mph",
+    "models\\2D\\axis_refill_handoff.mph",
+    "models\\2D\\axis_refill_tight_full.mph",
+    "models\\2D\\axis_refill_time.mph",
+    "models\\3D\\dome_diffusion.mph",
+    "models\\3D\\flat_diffusion.mph",
+    "models\\3D\\petal_diffusion.mph",
+    "models\\3D\\petal_refined_diffusion.mph",
+    "models\\3D\\slosh_early0.mph",
+    "models\\3D\\slosh_early12.mph",
+    "models\\3D\\slosh_early3.mph",
+    "models\\3D\\slosh_early_dt.mph",
+    "models\\3D\\slosh_meshcheck.mph",
+    "models\\3D\\slosh_rest.mph",
+    "models\\3D\\wave3d_base.mph",
+    "models\\3D\\wave3d_fine.mph",
+    "models\\3D\\wave3d_joint.mph",
+    "models\\3D\\wave3d_timefine.mph"
+  ],
+  "documents": [
+    "README.md",
+    "Axisymmetric.md",
+    "Geometry3D.md",
+    "Research_Report.md",
+    "Slosh.md",
+    "Transport.md",
+    "Validation.md"
+  ],
+  "animation_frames": {
+    "drink_refill.gif": 46,
+    "calibrated_drink_refill.gif": 46,
+    "wave3d_pulse.gif": 51
+  },
+  "png_figures": 21
+}

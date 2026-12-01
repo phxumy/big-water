@@ -1,0 +1,39 @@
+{
+  "system": "Windows-2022Server-10.0.20348-SP0",
+  "comsol_root": "D:\\COMSOL Multiphysics 5.4",
+  "comsol_version": "COMSOL Multiphysics 5.4.0.225",
+  "tools": {
+    "comsol.exe": true,
+    "comsolbatch.exe": true,
+    "comsolcompile.exe": true,
+    "comsolmphserver.exe": true
+  },
+  "java_runtime_bundled": true,
+  "matlab_detected": true,
+  "matlab_livelink_directory_detected": true,
+  "python": "D:\\anaconda3\\python.exe",
+  "python_version": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "matplotlib": "3.9.2",
+    "pillow": "10.4.0",
+    "threadpoolctl": "3.5.0"
+  },
+  "java_api_probe_from_this_run": [
+    "PRODUCT COMSOL true",
+    "PRODUCT CFD true",
+    "PRODUCT CHEM true",
+    "PRODUCT MICROFLUIDICS true",
+    "PRODUCT LLMATLAB true",
+    "INTERFACE LaminarFlow OK",
+    "INTERFACE TurbulentFlowkeps OK",
+    "INTERFACE DilutedSpecies OK",
+    "INTERFACE LevelSet OK",
+    "INTERFACE PhaseField OK",
+    "COMMON PrescribedDeformation [analysisCaseDeactivated, analysisCaseEdited, prescribedDeformation]",
+    "COMMON DeformingDomain [analysisCaseDeactivated, analysisCaseEdited, smoothingType, stiffeningFactor, initialDeformation]",
+    "COMMON PrescribedMeshDisplacement [analysisCaseDeactivated, analysisCaseEdited, prescribedMeshDisplacement]"
+  ]
+}

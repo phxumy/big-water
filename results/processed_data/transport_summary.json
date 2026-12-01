@@ -1,0 +1,38 @@
+{
+  "grid_nr": 60,
+  "grid_nz": 164,
+  "fill_steps": 96,
+  "rest_steps": 16,
+  "geometry_capacity_ml": 2078.7176429946526,
+  "calibrated_level_mm": 257.9657626272932,
+  "period_s": 36000.0,
+  "n_sips": 10,
+  "eigenvalue": 0.0014847047691034921,
+  "eigen_iterations": 8,
+  "eigen_residual_L1": 2.792864595591123e-13,
+  "lifetime_s": 5527.79770642587,
+  "truncated_mean_residence_s": 16807.600153124902,
+  "mean_tail_upper_bound_s": 1.9460425490999102e-277,
+  "collatz_upper": 0.0014847047691039636,
+  "last_S": 5.397647917904874e-282,
+  "last_resolved_direct_ratio": [
+    0.0014847047691035592
+  ],
+  "c_mode_peak_r_mm": 41.17441619177921,
+  "c_mode_peak_z_mm": 257.77896968249775,
+  "geometric_flux_residual": 2.7172816947917955e-17,
+  "region_mode_mass_fractions": {
+    "bottom": 0.0004592342324750929,
+    "near_wall": 0.1077279554858248,
+    "groove": 8.111620207763764e-05,
+    "center": 0.14345390468929461,
+    "bulk": 0.8919780555657002
+  },
+  "near_peak_fraction": 0.0011979185078426246,
+  "min_c": 0.0,
+  "max_c": 1.000000000000096,
+  "step_relative_balance_error": 2.4659279432338763e-15,
+  "step_absolute_balance_error": 4.440892098500626e-16,
+  "refill_rest_relative_mass_error": 2.4659279432338763e-15,
+  "cumulative_relative_balance_error": 3.1086244689504383e-15
+}

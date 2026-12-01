@@ -1,0 +1,2 @@
+geometry,rings,mesh_nodes,mesh_tets,liquid_nodes,liquid_tets,capacity_ml,fill_mm,water_ml,residual_level_mm,residual_ml,bottom_max_mm,aligned_residual
+petal,12,46138,252720,43010,235440,2059.236307874352,259.38682144928583,2000.0000000037946,14.673309056808781,99.99999999999999,5.0,1

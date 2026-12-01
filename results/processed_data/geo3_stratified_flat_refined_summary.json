@@ -1,0 +1,21 @@
+{
+  "geometry": "flat",
+  "rings": 8,
+  "steps_per_rest": 8,
+  "base_spacing_mm": 1.0,
+  "cycles": 100,
+  "full_nodes": 20634,
+  "full_tetrahedra": 108480,
+  "cycle_s": 36000.0,
+  "lambda_dominant": 0.6152699361184396,
+  "mode_relative_residual": 1.2302825253394347e-10,
+  "linearity_relative_error": 1.3952805503817948e-15,
+  "e_fold_h": 20.589087266389413,
+  "mean_exit_integral_h_through_last_cycle": 5.782875995771901,
+  "last_S": 6.478839107979391e-23,
+  "max_relative_rest_refill_drift": 7.594314534138513e-15,
+  "max_relative_cycle_budget_error": 3.586665496216198e-14,
+  "stage_min_concentration": -8.180738189254824e-19,
+  "stage_max_concentration": 1.0000000000000173,
+  "elapsed_s": 204.54700000211596
+}

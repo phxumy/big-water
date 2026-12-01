@@ -1,0 +1,13 @@
+﻿PRODUCT COMSOL true
+PRODUCT CFD true
+PRODUCT CHEM true
+PRODUCT MICROFLUIDICS true
+PRODUCT LLMATLAB true
+INTERFACE LaminarFlow OK
+INTERFACE TurbulentFlowkeps OK
+INTERFACE DilutedSpecies OK
+INTERFACE LevelSet OK
+INTERFACE PhaseField OK
+COMMON PrescribedDeformation [analysisCaseDeactivated, analysisCaseEdited, prescribedDeformation]
+COMMON DeformingDomain [analysisCaseDeactivated, analysisCaseEdited, smoothingType, stiffeningFactor, initialDeformation]
+COMMON PrescribedMeshDisplacement [analysisCaseDeactivated, analysisCaseEdited, prescribedMeshDisplacement]

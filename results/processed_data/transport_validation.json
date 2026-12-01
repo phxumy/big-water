@@ -1,0 +1,11 @@
+{
+  "operator_linearity_relative_L1": 4.3498020762339987e-16,
+  "repeat_rebuild_max_abs": 0.0,
+  "drain_uniform_max_error": 1.8096635301390052e-14,
+  "one_cycle_S_uniform": 0.049999999999999975,
+  "expected_one_cycle_S_uniform": 0.05,
+  "drain_volume_ml": 1900.0,
+  "refill_volume_ml": 1900.0,
+  "period_s": 36000.0,
+  "sharply_fitted_liquid_domain": true
+}

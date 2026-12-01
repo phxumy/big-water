@@ -1,0 +1,21 @@
+{
+  "geometry": "petal",
+  "rings": 8,
+  "steps_per_rest": 8,
+  "base_spacing_mm": 1.0,
+  "cycles": 100,
+  "full_nodes": 20996,
+  "full_tetrahedra": 110400,
+  "cycle_s": 36000.0,
+  "lambda_dominant": 0.621197605716982,
+  "mode_relative_residual": 5.899973382229072e-10,
+  "linearity_relative_error": 1.4813657040120393e-15,
+  "e_fold_h": 21.003724208061087,
+  "mean_exit_integral_h_through_last_cycle": 5.793988996935082,
+  "last_S": 1.6464854575391807e-22,
+  "max_relative_rest_refill_drift": 1.019853876478549e-14,
+  "max_relative_cycle_budget_error": 6.6142394614033e-14,
+  "stage_min_concentration": -5.850640627579923e-19,
+  "stage_max_concentration": 1.000000000000134,
+  "elapsed_s": 203.96900000050664
+}
